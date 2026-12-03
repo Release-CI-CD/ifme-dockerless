@@ -21,6 +21,7 @@ Davranış kurallarımız için harika bir [Katılımcı Sözleşmesi](http://co
 [okuyunuz](https://github.com/ifmeorg/ifme/blob/main/code_of_conduct.md).
 .
 
+
 ** Proje hedeflerimiz ve nasıl (yalnızca geliştirici olarak değil) katkıda bulunabileceğiniz konusunda [burayı](https://github.com/ifmeorg/ifme/blob/main/CONTRIBUTING.md) okuyun.**
 
 ## Dokümantasyon
