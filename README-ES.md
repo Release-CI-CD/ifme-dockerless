@@ -10,6 +10,7 @@ README en: [Ingles](https://github.com/ifmeorg/ifme/blob/main/README.md), [Portu
 
 # if-me.org
 
+
 [if-me.org](https://www.if-me.org/) una comunidad para experiencias de salud mental que alienta a las personas a compartir sus historias personales con aliados de confianza. Los aliados de confianza son las personas con las que interactuamos a diario, incluidos amigos, familiares, compañeros de trabajo, maestros y trabajadores de salud mental.
 
 Tratar con la salud mental es lo que nos hace humanos. Pero para muchos de nosotros, es una lucha ser abierto al respecto. No todos son consejeros o terapeutas. Las personas con las que interactuamos todos los días dan forma a nuestras emociones y comportamiento. Involucrarlos en el tratamiento de la salud mental es la clave para la recuperación.
